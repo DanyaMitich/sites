@@ -14,6 +14,8 @@ For sellers on Wildberries, Ozon and Yandex Market
 
 The Personal AI System runs on your server. It calculates profit per unit before you buy, searches for products on the marketplaces, and prepares replies to reviews and product-card texts. It changes nothing in your account without you.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-selleram&m=hero) Pricing ↓

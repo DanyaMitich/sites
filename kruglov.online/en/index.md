@@ -79,6 +79,12 @@ Analytics, digitalisation, optimisation, marketing and sales.
 
 [onemancompany.moscow →](https://onemancompany.moscow/)
 
+### uspeXX
+
+Помощник для откликов на hh.ru: разбирает вакансию, подсказывает, стоит ли откликаться, и пишет письмо из ваших фактов.
+
+[uspexx.ru →](https://uspexx.ru/)
+
 ### be-profi
 
 A website for sharing ideas and learning AI.

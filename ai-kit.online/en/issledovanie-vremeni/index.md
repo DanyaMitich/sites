@@ -118,6 +118,39 @@ There are things most people simply never get around to: there is too much small
 
 | Task | By hand, h/yr | With the System  | Where the benefit is
 
+## How much money you can keep
+
+Time is not the only thing digital routine costs. When an assistant watches prices, subscriptions and deadlines, some money stays in your pocket: you buy on the day the price really drops, a subscription is cancelled before it renews, a fine is paid within the discount period. We count per person, cautiously, and only what you were going to buy or pay anyway. This money is not part of the time calculation above.
+
+| What | Per year | How we counted
+
+| Purchases at a genuinely lower price
+The assistant watches the price of things you need in advance and tells you when it has really dropped, not just been “crossed out”. | 1 200–4 600 ₽
+calculation on assumptions | Online purchases ≈ 79,000–92,000 ₽ per person per year: the 2025 market is 11.5 trillion ₽ by AKIT’s estimate or 13.4 trillion ₽ by Data Insight (different methods), ÷ 146 million people. × 15–25% of purchases that can wait (estimate) × 10–20% price difference (estimate — more cautious than shoppers themselves expected in a 2023 survey: 27–47%). Both shares are our assumptions; nothing was measured.
+Source: [Data Insight and AKIT: online retail 2025 — 13.4 and 11.5 trillion ₽](https://finance.mail.ru/article/pokupatel-beret-chasche-no-menshe-69203344/); [Yandex Market survey before 11.11, 2023: shoppers expect 27–47% discounts](https://www.retail.ru/news/yandeks-market-na-rasprodazhe-11-11-pokupateli-ozhidayut-skidki-do-50/)
+
+| Holidays: a tour or tickets below the usual price
+Watches tours, tickets and early-booking offers for your dates and budget for weeks. | 4 400–9 300 ₽
+per person, if you travel at least once a year; for two — roughly double
+calculation on an assumption | A package tour to Turkey costs 88–93 thousand ₽ per person (ATOR, April 2024, May-holiday tours) × 5–10% of the price (estimate). Tour operators quoted early-booking discounts of up to 35–40% (2025) — we take only a small part: not every tour matches your dates.
+Source: [ATOR: average Turkey tour 88–93 thousand ₽ per person (Profile, April 2024)](https://profile.ru/news/lifestyle/travels/v-ator-rasskazali-skolko-stoyat-tury-vse-vkljucheno-v-turciju-na-majskie-prazdniki-1481042/); [Coral Travel: early booking 2025 — discounts up to 35%](https://www.tourdom.ru/news/rannee-bronirovanie-2025-skidki-do-35-i-vygodnye-usloviya-na-letniy-otdykh.html)
+
+| Forgotten subscriptions
+Sees the charges and reminds you to cancel a subscription before it renews. | 200–1 000 ₽
+estimate | 1–2 unwanted charges a year × 200–500 ₽. Basis — a survey: 72% of Russians have paid for a forgotten subscription at least once, 18% regularly; most spend up to 500–1,000 ₽ a month on subscriptions.
+Source: [Renaissance Insurance survey, April 2026, 1,505 people](https://finance.rambler.ru/money/56461566-renessans-strahovanie-izuchila-otnoshenie-rossiyan-k-podpiskam/)
+
+| Fines and bills — on time
+Checks fines and bills under your login and reminds you before the discount period ends. | up to 700 ₽
+estimate | Most traffic fines, except for a number of serious offences, can be paid with a 25% discount within 30 days of the ruling: 250 ₽ off every 1,000 ₽ (Administrative Code, art. 32.2, part 1.3). Not paid within 60 days after the ruling takes effect — an additional fine of double the unpaid amount, at least 1,000 ₽ (Administrative Code, art. 20.25, part 1). Late fees on utility bills are 1/300 of the rate per day from day 31 to day 90, and 1/130 from day 91 (Housing Code, art. 155, part 14); until the end of 2026 the rate is capped at 9.5% (Government Decree No. 329 of 18.03.2025): about 65 ₽ on a 7,000 ₽ debt for 30 days. Range: 0–2,000 ₽ of fines a year and one or two late bills.
+Source: [Rossiyskaya Gazeta: 25% discount on traffic fines in 2026](https://rg.ru/post/skidka-na-shtrafy-gibdd-skolko-mozhno-sekonomit-i-kak-oplatit.html); [Buh.ru: reduced utility late fees kept until 2026](https://buh.ru/news/vlasti-sokhranili-do-2026-goda-ponizhennye-peni-za-prosrochku-oplaty-uslug-zhkkh.html)
+
+1 400–6 300 ₽a year one person may keep: purchases, subscriptions, fines and bills
+
+5 800–15 600 ₽a year — if you also take one holiday trip
+
+“Estimate” is our assumption, shown in the calculation; “calculation” is arithmetic from source figures and our assumptions. Everyone’s sum is different: the range runs from a cautious to a bold estimate and is not a promise.
+
 ## How we calculated
 
 The method in five steps

@@ -10,6 +10,7 @@
 - [Личная ИИ-система для предпринимателя](https://ai-kit.online/biznes/): Отчёты, закупки и переписка готовы раньше, чем вы о них вспомнили
 - [Нейросеть для контента эксперта и онлайн-школы — личная ИИ-система](https://ai-kit.online/eksperty/): Утром — разбор вашей ниши за неделю и черновики постов. Вы пишете, а не ищете
 - [Personal AI System — installation and setup](https://ai-kit.online/en/): A Personal AI System on your own server: tasks by voice, text or photo in Telegram, and it keeps working while you're busy. Guided setup — RUB 25,000.
+- [Флиппинг флоу](https://ai-kit.online/flipping-flow/): Экономика квартиры до аванса и один экран для всех участников сделки: бюджет, график, фото и история изменений. Предзаказ, установка с декабря 2026.
 - [Hermes Agent под ключ — установка своего ИИ-агента на ваш сервер](https://ai-kit.online/hermes-agent/): Hermes Agent под ключ: свой ИИ-агент в вашем Телеграме и на вашем сервере — настраиваем мы
 - [Поручите Системе задачу](https://ai-kit.online/igra/): Игра-схема: бросьте задачу в Телеграм, почту, голос или папку — и посмотрите, как личная ИИ-система раздаёт её инструментам и возвращает результат.
 - [Сколько времени съедает цифровая рутина — исследование](https://ai-kit.online/issledovanie-vremeni/): Исследование личного цифрового времени: сколько часов в день, неделю и год уходит на рутину в сети и сколько возвращают чат-бот, ассистенты и ИИ-система.
@@ -33,6 +34,16 @@
 - [AI for a real estate agent: search, descriptions, correspondence — a personal AI System](https://ai-kit.online/en/rieltoram/): A real estate agent's secretary, analyst and marketer — in one Telegram
 - [A neural network for marketplaces: reviews, product cards, profit per unit](https://ai-kit.online/en/selleram/): An analytics service shows numbers. The System does the work with them
 - [AI for lawyers and attorneys: a Neurolawyer, anonymized documents](https://ai-kit.online/en/yuristam/): A client's cases, case law and documents — in one System. Names and details do not leave it
+- [Памятка AI Kit: Как AI Kit следит за ценами](https://ai-kit.online/pamyatka/cena/): Памятка AI Kit: Как AI Kit следит за ценами. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit читает чат класса](https://ai-kit.online/pamyatka/chat/): Памятка AI Kit: Как AI Kit читает чат класса. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit конспектирует вебинары](https://ai-kit.online/pamyatka/efir/): Памятка AI Kit: Как AI Kit конспектирует вебинары. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit следит за клиентами](https://ai-kit.online/pamyatka/klienty/): Памятка AI Kit: Как AI Kit следит за клиентами. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit следит за конкурентами](https://ai-kit.online/pamyatka/konkurent/): Памятка AI Kit: Как AI Kit следит за конкурентами. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit ищет квартиру](https://ai-kit.online/pamyatka/kvartira/): Памятка AI Kit: Как AI Kit ищет квартиру. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit разбирает почту](https://ai-kit.online/pamyatka/pochta/): Памятка AI Kit: Как AI Kit разбирает почту. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit делает посты из эфира](https://ai-kit.online/pamyatka/posty/): Памятка AI Kit: Как AI Kit делает посты из эфира. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Чат-бот, сервис, агент и система — в чём разница](https://ai-kit.online/pamyatka/sistema/): Памятка AI Kit: Чат-бот, сервис, агент и система — в чём разница. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
+- [Памятка AI Kit: Как AI Kit ловит горящий тур](https://ai-kit.online/pamyatka/tur/): Памятка AI Kit: Как AI Kit ловит горящий тур. Личный ИИ-помощник сам следит за нужным и пишет вам в Телеграм.
 - [Согласие на статистику сайта · личная ИИ-система](https://ai-kit.online/politika/statistika/): Согласие на статистику сайта ai-kit.online: что считает Яндекс Метрика, как включить её и как отказаться в любой момент.
 - [面向创业者的个人AI系统](https://ai-kit.online/zh/biznes/): 报表、采购和往来邮件，早在您想起之前就已准备就绪
 - [面向专家和线上学校内容的神经网络——个人AI系统](https://ai-kit.online/zh/eksperty/): 早上就能看到您所在领域本周的分析和帖子草稿。您只需写作，无需四处搜集

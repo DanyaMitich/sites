@@ -18,7 +18,7 @@ Property Partners LLC · Moscow
 
 Property flipping in Moscow: we find, check, renovate and sell.
 
-New flipping candidates this week: 1 updated 09.11, 08:45 [ Hot deals: 3top-quality investment ideas (in Russian)](https://property-partners.ru/goryachie/)
+New flipping candidates this week: 3 updated 10.11, 20:15 [ Hot deals: 3top-quality investment ideas (in Russian)](https://property-partners.ru/goryachie/)
 
 ## What we do
 

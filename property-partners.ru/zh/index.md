@@ -18,7 +18,7 @@ Property Partners 有限责任公司 · 莫斯科
 
 莫斯科房产翻新转售：寻找、核查、装修、出售。
 
-本周新增可翻新转售的房源：1 套 更新于 09.11, 08:45 [ 热门房源：3优质投资机会（俄文页面）](https://property-partners.ru/goryachie/)
+本周新增可翻新转售的房源：3 套 更新于 10.11, 20:15 [ 热门房源：3优质投资机会（俄文页面）](https://property-partners.ru/goryachie/)
 
 ## 我们的业务
 

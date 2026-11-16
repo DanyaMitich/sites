@@ -14,6 +14,8 @@ For entrepreneurs
 
 The personal AI System works on your server. It pulls data from spreadsheets, email and accounts by itself, does the calculations and sends the finished result to Telegram. Installation and operation are set up for a person who is not into systems and settings.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-biznes&m=hero) How much it costs ↓

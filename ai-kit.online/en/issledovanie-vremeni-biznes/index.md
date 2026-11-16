@@ -118,6 +118,42 @@ There are tasks that someone doing everything alone never gets around to: too mu
 
 | Task | By hand, h/yr | With the System  | Where the benefit is
 
+## What it means in money
+
+The working time of an entrepreneur or expert is worth money. Below is what the returned hours are worth, and where the money is direct: an enquiry answered in time, a client payment you did not forget to chase, a reporting deadline you did not miss. The figures are cautious; for rows marked “example”, plug in your own.
+
+| What | Per year | How we counted
+
+| Value of the returned hours
+Hours the System takes off your digital routine (calculated above), at the price of your hour. | ≈ 220 000–630 000 ₽
+expected; spread 80,000–1,030,000 ₽
+calculation; 1,500 ₽ is an estimate | These hours turn into money only if you spend them on paid work. Expected about 360–420 hours a year (the midpoints of three scenarios) × 600–1,500 ₽ per hour ≈ 220,000–630,000 ₽. The spread from a cautious to a bold estimate is 133–686 hours a year, i.e. 80,000–1,030,000 ₽. 600 ₽ is the average accrued salary of an employee in 2025 before personal income tax: 100,360 ₽ a month × 12 ÷ 1,976 working hours ≈ 609 ₽, rounded to 600 ₽. 1,500 ₽ is an estimate: an owner’s or expert’s hour; if yours costs more, use your own.
+Source: [Rosstat: “Wages” section](https://rosstat.gov.ru/labor_market_employment_salaries); [100,360 ₽ for 2025 — Rosstat data as reported by Brobank](https://brobank.ru/srednyaya-zarplata-v-rossii/)
+
+| Client payments — on time
+A payment board: who owes how much, a timely reminder to the client, a draft claim letter. | 6 900–13 800 ₽
+example | For every day of delay the client owes interest at the key rate (Civil Code, art. 395): about 2,300 ₽ on 200,000 ₽ for 30 days at the Bank of Russia key rate of 14% as of 09.11.2026. Example: 3–6 such delays a year. The interest has to be claimed — it will not come by itself; if the contract sets a penalty, the penalty is recovered instead of this interest (art. 395, para. 4). What matters most is not the interest but having the money sooner: 37% of entrepreneurs reported rising non-payments by counterparties in an RSPP survey (2024).
+Source: [Bank of Russia: key rate](https://www.cbr.ru/hd_base/KeyRate/); [RSPP: 37% of entrepreneurs report rising non-payments](https://www.bfm.ru/news/561205)
+
+| Enquiries that did not go cold
+Morning and afternoon — a summary of new enquiries with a draft reply; none waits until tomorrow. | 120 000–240 000 ₽
+revenue, not profit; do not add to other rows
+example; share is an estimate | Example: 20 enquiries a month × 12 × 5–10% of enquiries lost because the reply came the next day × average order 10,000 ₽. The 5–10% share is our assumption; nothing was measured. This is revenue, not profit. For reference: in a Sellty test (B2B wholesale, companies with 0.3–3 billion ₽ revenue) only 33% of 1,000 enquiries got an answer, after 1 day to 2 weeks; according to Harvard Business Review (2011), firms that replied within an hour were nearly 7 times as likely to reach a decision maker.
+Source: [Sellty, 2023: 33% of enquiries answered](https://www.comnews.ru/content/229794/2023-10-30/2023-w44/1010/do-70-klientskikh-zayavok-optovoy-torgovle-teryaetsya); [HBR, 2011: The Short Life of Online Sales Leads](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)
+
+| Reporting and tax deadlines
+A deadline board: returns, contributions, taxes — a reminder with documents ready. | up to 2 000 ₽
+estimate | A tax return filed late means a fine of at least 1,000 ₽ (Tax Code, art. 119). Overdue tax means late interest: for sole proprietors 1/300 of the key rate per day; for companies in 2025–2026, 1/150 from day 31 to day 90 (Tax Code, art. 75, para. 5.1). Range: 0–2 missed deadlines a year.
+Source: [Buh.ru: special late-interest rules extended to 2026](https://buh.ru/news/osobyy-rezhim-rascheta-peney-prodlen-na-2026-god.html)
+
+| Competitors’ prices
+Once a week — what has changed in competitors’ prices and offers. | your own
+your own sum | No figure here: the benefit depends on your market — raising your price in time as the market moves, or not losing a client when a competitor offers a discount. We found no general measurement.
+
+≈ 220 000–630 000 ₽a year, expected — the value of returned working hours at 600–1,500 ₽ per hour; spread 80,000–1,030,000 ₽
+
+We do not add the table rows to each other or to the value of hours: hours are time, enquiries are revenue rather than profit, interest and fines are savings; everything depends on your business. “Example” is a calculation on illustrative numbers, “estimate” is our assumption, “calculation” is arithmetic from sources. This is not a promise.
+
 ## How we calculated
 
 The method in six steps

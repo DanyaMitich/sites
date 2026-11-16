@@ -14,6 +14,8 @@ Hermes Agent turnkey · your own AI agent
 
 We install Hermes Agent as part of the Personal AI System: the agent plus memory, a schedule and a watchdog. We set it up on your server and connect Telegram, email, memory and an AI model paid for in roubles. The server and everything on it is yours, with no ties to us.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot (in Russian) →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-hermes-agent&m=hero) What it costs ↓

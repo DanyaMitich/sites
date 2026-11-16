@@ -14,6 +14,8 @@ For career consultants and coaches
 
 The Personal AI System runs on your server. Every day it finds vacancies for your clients and prepares draft cover letters. The client applies themselves, and you see how the search is going.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-konsultanty&m=hero) Pricing ↓

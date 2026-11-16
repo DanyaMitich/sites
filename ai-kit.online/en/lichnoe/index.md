@@ -14,6 +14,8 @@ For personal matters
 
 A Personal AI System works on your own server. It sorts mail and files, reminds you of deadlines, finds what you need in the archive and replies in Telegram — by voice or text. Installation and operation are set up for a person who is not versed in systems and settings.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot (in Russian) →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-lichnoe&m=hero) Pricing ↓

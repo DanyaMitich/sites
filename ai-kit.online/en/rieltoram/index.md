@@ -14,6 +14,8 @@ For independent real estate agents and brokers
 
 The Personal AI System runs on your server. It looks for options matching a client's request, shows a building's price history, writes property descriptions and sorts through correspondence. The decisions and the signature are yours.
 
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
+
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
 [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-rieltoram&m=hero) Pricing ↓

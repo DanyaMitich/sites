@@ -79,6 +79,12 @@ kruglov.online
 
 [onemancompany.moscow →](https://onemancompany.moscow/)
 
+### uspeXX
+
+Помощник для откликов на hh.ru: разбирает вакансию, подсказывает, стоит ли откликаться, и пишет письмо из ваших фактов.
+
+[uspexx.ru →](https://uspexx.ru/)
+
 ### be-profi
 
 交流想法、学习 AI 的网站。

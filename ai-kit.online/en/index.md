@@ -12,6 +12,10 @@ Personal AI System  [Dashboard](https://ai-kit.online/kabinet/)  [Install](https
 
 AI Kit
 
+Platforms will be challenged not by other platforms, but by users’ own personal agents. <…> Every person will have a smart assistant… (translated from Russian)Herman Gref, CEO of SberbankPlatform Economy Day, 11.11.2026 · [RIA Novosti (in Russian)](https://ria.ru/20261111/gref-2130982145.html)
+
+The Personal AI System is that assistant today. It works for you.
+
 ## Can your chatbot or AI agent…
 
 …in 7 days, assemble 300 years of your family history from several state archives, link it with data from a genetic testing database and national memorial websites, handle the correspondence to fill in missing information, and build a private, interactive, modern-looking website for the whole family — using only 1–2 hours of your own time?
@@ -113,6 +117,8 @@ Yes. The server and the data are yours: you are fully independent of us and of e
 Your front-row ticket to AI technology — [Install](https://ai-kit.online/v-kanal.php?t=b&s=sistema&m=bilet)
 
 It's not a language model or a Telegram bot, but your own Personal AI System: tasks by voice, text or photo, results as a document, website or message — while you're busy with something else.
+
+The System works with both Russian and international websites and services at the same time — and combines the technologies of both.
 
 Our job is to install and set it up for you: tailored to your work, safely, easily and quickly. Pricing
 
