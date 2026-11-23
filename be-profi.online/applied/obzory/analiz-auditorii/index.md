@@ -1,6 +1,6 @@
 ---
-title: "Кто на самом деле подписан на вас: сервисы анализа аудитории Instagram и YouTube — be-profi"
-description: "Что показывают сервисы анализа аудитории Instagram и YouTube, какие работают с оплатой из России и какой выбрать: свой аккаунт, проверка блогера, канал на YouTube."
+title: "Кто на самом деле подписан на вас: сервисы анализа аудитории Instagram* и YouTube — be-profi"
+description: "Что показывают сервисы анализа аудитории Instagram* и YouTube, какие работают с оплатой из России и какой выбрать: свой аккаунт, проверка блогера, канал на YouTube."
 canonical: https://be-profi.online/applied/obzory/analiz-auditorii/
 lang: ru
 ---

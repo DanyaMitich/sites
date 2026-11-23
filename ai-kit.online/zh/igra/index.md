@@ -8,7 +8,7 @@ lang: zh-Hans
 Оригинал страницы: https://ai-kit.online/zh/igra/
 [РУ](https://ai-kit.online/zh/igra/)[EN](https://ai-kit.online/en/igra/)[中文](https://ai-kit.online/zh/igra/)
 
-[个人AI系统](https://ai-kit.online/) [安装机器人 →](https://ai-kit.online/v-kanal.php?t=b&s=sistema&m=igra-shapka)
+[个人AI系统](https://ai-kit.online/) [安装机器人 →](https://ai-kit.online/kupit/?ist=sistema_igra_shapka)
 
 游戏 · 一分钟
 
@@ -18,7 +18,7 @@ lang: zh-Hans
 
 一个系统——多个渠道和工具
 
-回复会发到 Telegram 或邮箱，文件存入网盘中的文件夹，报告发布到您的网站。每个档位包含什么、安装如何进行——在机器人里有分步说明。 [机器人中的安装流程 →](https://ai-kit.online/v-kanal.php?t=b&s=sistema&m=igra)
+回复会发到 Telegram 或邮箱，文件存入网盘中的文件夹，报告发布到您的网站。每个档位包含什么、安装如何进行——在机器人里有分步说明。 [机器人中的安装流程 →](https://ai-kit.online/kupit/?ist=sistema_igra)
 
 示意图游戏：其中的文件、数字和期限均为虚构。“基础”属于“全套系统”，“附加”为可选项，需另行付费。
 

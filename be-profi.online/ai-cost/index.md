@@ -6,7 +6,7 @@ lang: ru
 ---
 
 Оригинал страницы: https://be-profi.online/ai-cost/
-[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Телеграм](https://t.me/be_profi_online)
+[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)[Телеграм](https://t.me/be_profi_online)
 
 [Главная](https://be-profi.online/)
 
@@ -16,7 +16,7 @@ lang: ru
 
 Томаш Тунгуз — венчурный инвестор из фонда Theory Ventures. Он регулярно разбирает рынок ИИ по цифрам и пишет об этом короткие статьи. Здесь — конспект двух его статей за октябрь 2026 года. Числа взяты из статей, у каждого стоит дата, ссылки на оригиналы — внизу страницы.
 
-Пара слов, чтобы было понятно дальше. Модель — это сам «мозг» ИИ (их выпускают Google, OpenAI, Anthropic, Meta и другие). Токен — кусочек текста, примерно слог или короткое слово. За работу ИИ платят именно за токены: сколько модель прочитала (входные токены) и сколько написала (выходные).
+Пара слов, чтобы было понятно дальше. Модель — это сам «мозг» ИИ (их выпускают Google, OpenAI, Anthropic, Meta* и другие). Токен — кусочек текста, примерно слог или короткое слово. За работу ИИ платят именно за токены: сколько модель прочитала (входные токены) и сколько написала (выходные).
 
 ## Что выяснил Тунгуз
 
@@ -53,7 +53,11 @@ lang: ru
 - Tomasz Tunguz, [«A Change in AI Strategy»](https://tomtunguz.com/what-if-the-models-are-commoditized/), 07.10.2026 — ИИ как массовый товар, рост объёма и падение цены токенов.
 - Источники, на которые опирается автор: [рейтинг моделей Artificial Analysis](https://artificialanalysis.ai/models), [индекс расходов на ИИ Ramp, сентябрь 2026](https://ramp.com/data/ai-index-sept-2026).
 
+* Meta признана экстремистской организацией и запрещена в России.
+
 В Телеграме: публикации — [канал @be_profi_online](https://t.me/be_profi_online), общение — [группа @be_profi_chat](https://t.me/be_profi_chat) с темами «Фундаментальное», «Прикладное» и General. [НазадГлавная](https://be-profi.online/)
+
+[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)
 
 be-profi.online — знания о мире новых технологий.
 Вопросы и пожелания: [info@be-profi.online](mailto:info@be-profi.online)
@@ -62,5 +66,6 @@ be-profi.online — знания о мире новых технологий.
 общение — [@be_profi_chat](https://t.me/be_profi_chat)
 
 [Политика обработки персональных данных](https://be-profi.online/politika/)
+[Настройки статистики](https://be-profi.online/politika/)
 
 ИП Круглов Даниил Дмитриевич · ИНН 027311183306 · ОГРНИП 326774600849613

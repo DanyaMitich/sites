@@ -228,7 +228,7 @@ The bot in Telegram will ask what you do, suggest what the System will take over
 
 Installation with a promo code — RUB 18,000 instead of RUB 25,000. The code arrives immediately and is valid for 7 days.
 
-News and examples are in our [Telegram channel “Personal AI System”](https://t.me/+FnqUPVjNTeowNjIy) (in Russian). For personal questions, write to Daniil Kruglov: [@property4partners](https://t.me/property4partners) on Telegram.
+News and examples are in our [Telegram channel “Personal AI System”](https://t.me/ai_kit_online) (in Russian). For personal questions, write to Daniil Kruglov: [@property4partners](https://t.me/property4partners) on Telegram.
 
 Contact on WeChat
 WeChat ID: apollo_vtb

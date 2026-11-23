@@ -8,7 +8,7 @@ lang: zh-Hans
 Оригинал страницы: https://be-profi.online/zh/
 [РУ](https://be-profi.online/)[EN](https://be-profi.online/en/)[中文](https://be-profi.online/zh/)
 
-[be-profi](https://be-profi.online/zh/) AI 资讯我们能提供的帮助[Telegram](https://t.me/be_profi_online)
+[be-profi](https://be-profi.online/zh/) AI 资讯我们能提供的帮助[AI 技能交易所](https://be-profi.online/birzha-navykov/)[Telegram](https://t.me/be_profi_online)
 
 项目目标
 
@@ -103,4 +103,4 @@ Telegram 机器人，解答本站课程和主题相关的问题。（俄文） [
 微信号: apollo_vtb
 用微信扫码添加好友
 
-be-profi.online：关于新技术世界的知识info@be-profi.online · [数据处理政策（俄文页面）](https://be-profi.online/politika/)
+be-profi.online：关于新技术世界的知识info@be-profi.online · [数据处理政策（俄文页面）](https://be-profi.online/politika/) · [AI 技能交易所](https://be-profi.online/birzha-navykov/)

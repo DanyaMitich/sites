@@ -8,7 +8,7 @@ lang: en
 Оригинал страницы: https://be-profi.online/en/
 [РУ](https://be-profi.online/)[EN](https://be-profi.online/en/)[中文](https://be-profi.online/zh/)
 
-[be-profi](https://be-profi.online/en/) AI newsHow we can help[Telegram](https://t.me/be_profi_online)
+[be-profi](https://be-profi.online/en/) AI newsHow we can help[AI Skills Exchange](https://be-profi.online/birzha-navykov/)[Telegram](https://t.me/be_profi_online)
 
 Our goal
 
@@ -103,4 +103,4 @@ Contact on WeChat
 WeChat ID: apollo_vtb
 Scan in WeChat to add me
 
-be-profi.online: knowledge about the world of new technologiesinfo@be-profi.online · [Data policy (in Russian)](https://be-profi.online/politika/)
+be-profi.online: knowledge about the world of new technologiesinfo@be-profi.online · [Data policy (in Russian)](https://be-profi.online/politika/) · [AI Skills Exchange](https://be-profi.online/birzha-navykov/)

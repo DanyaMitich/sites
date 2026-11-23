@@ -228,7 +228,7 @@ Telegram 里的机器人会询问您的工作，建议系统可以接手哪些�
 
 使用优惠码安装——18,000 卢布，原价 25,000 卢布。优惠码即时发送，有效期 7 天。
 
-新闻和案例请看我们的 [Telegram 频道“个人 AI 系统”](https://t.me/+FnqUPVjNTeowNjIy)（俄语）。个人问题请联系达尼伊尔·克鲁格洛夫：Telegram [@property4partners](https://t.me/property4partners)。
+新闻和案例请看我们的 [Telegram 频道“个人 AI 系统”](https://t.me/ai_kit_online)（俄语）。个人问题请联系达尼伊尔·克鲁格洛夫：Telegram [@property4partners](https://t.me/property4partners)。
 
 微信联系
 微信号: apollo_vtb

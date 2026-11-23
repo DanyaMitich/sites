@@ -6,7 +6,7 @@ lang: ru
 ---
 
 Оригинал страницы: https://be-profi.online/applied/instrukcii/ozhivit-foto-neyrosetyu/
-[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Телеграм](https://t.me/be_profi_online)
+[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)[Телеграм](https://t.me/be_profi_online)
 
 [Главная](https://be-profi.online/) / [Прикладные знания](https://be-profi.online/applied/) / [Инструкции](https://be-profi.online/applied/#instrukcii)
 
@@ -88,6 +88,8 @@ lang: ru
 
 Письмо уйдёт на info@be-profi.online. Как мы обращаемся с данными — [политика](https://be-profi.online/politika/). [НазадВсе инструкции](https://be-profi.online/applied/#instrukcii)
 
+[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)
+
 be-profi.online — знания о мире новых технологий.
 Вопросы и пожелания: [info@be-profi.online](mailto:info@be-profi.online)
 
@@ -95,5 +97,6 @@ be-profi.online — знания о мире новых технологий.
 общение — [@be_profi_chat](https://t.me/be_profi_chat)
 
 [Политика обработки персональных данных](https://be-profi.online/politika/)
+[Настройки статистики](https://be-profi.online/politika/)
 
 ИП Круглов Даниил Дмитриевич · ИНН 027311183306 · ОГРНИП 326774600849613

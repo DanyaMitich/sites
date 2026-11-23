@@ -6,7 +6,7 @@ lang: ru
 ---
 
 Оригинал страницы: https://be-profi.online/applied/opyty/podpiski-modeley/
-[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Телеграм](https://t.me/be_profi_online)
+[be-profi](https://be-profi.online/)[Прикладные знания](https://be-profi.online/applied/)[Фундаментальные знания](https://be-profi.online/fundamentals/)[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)[Телеграм](https://t.me/be_profi_online)
 
 [Главная](https://be-profi.online/) / [Прикладные знания](https://be-profi.online/applied/) / [Наши опыты](https://be-profi.online/applied/#opyty)
 
@@ -229,7 +229,9 @@ lang: ru
 
 Разберём вашу задачу бесплатно. Напишите, чем вы заняты и что отнимает время, — ответим, что из этого можно отдать ИИ и как начать.[Разобрать мою задачу](mailto:info@be-profi.online?subject=%D0%A0%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BC%D0%BE%D1%8E%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83)
 
-Письмо уйдёт на info@be-profi.online. Как мы обращаемся с данными — [политика](https://be-profi.online/politika/). [НазадВсе опыты](https://be-profi.online/applied/#opyty)[Опыт раньшеКак ИИ-помощнику тратить меньше: два правила и меньше инструментов на трёх моделях](https://be-profi.online/applied/opyty/ekonomiya-rashoda/)
+Письмо уйдёт на info@be-profi.online. Как мы обращаемся с данными — [политика](https://be-profi.online/politika/). [Опыт новееСколько стоит сопроводительное письмо от нейросети: цены девяти моделей](https://be-profi.online/applied/opyty/cena-pisma-nejroseti/)[Опыт раньшеКак ИИ-помощнику тратить меньше: два правила и меньше инструментов на трёх моделях](https://be-profi.online/applied/opyty/ekonomiya-rashoda/)
+
+[Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)
 
 be-profi.online — знания о мире новых технологий.
 Вопросы и пожелания: [info@be-profi.online](mailto:info@be-profi.online)
@@ -238,5 +240,6 @@ be-profi.online — знания о мире новых технологий.
 общение — [@be_profi_chat](https://t.me/be_profi_chat)
 
 [Политика обработки персональных данных](https://be-profi.online/politika/)
+[Настройки статистики](https://be-profi.online/politika/)
 
 ИП Круглов Даниил Дмитриевич · ИНН 027311183306 · ОГРНИП 326774600849613

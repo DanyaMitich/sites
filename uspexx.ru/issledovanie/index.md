@@ -6,7 +6,7 @@ lang: ru
 ---
 
 Оригинал страницы: https://uspexx.ru/issledovanie/
-uspeXX.ru[О помощнике](https://uspexx.ru/)
+[uspeXX.ru](https://uspexx.ru/)[О помощнике](https://uspexx.ru/)
 
 Исследование · ноябрь 2026
 
@@ -173,6 +173,10 @@ LinkedIn запрещает ботов и другие неразрешённы�
 - Mobley v. Workday: обзор Holland & Knight, 05.2025 (по пересказу); EEOC и iTutorGroup, 11.09.2023: eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit
 - Справки hh.ru для работодателей: тест к вакансии — feedback.hh.ru/knowledge-base/article/1339; обязательное сопроводительное письмо — /article/1846
 
-Нашли ошибку или есть данные новее — напишите нам в [Телеграм-бот](https://t.me/uspe_hh_bot?start=rd_usp_issl). Исследование можно цитировать со ссылкой на эту страницу.
+Нашли ошибку или есть данные новее — напишите нам в [Телеграм-бот](https://t.me/uspexx_ru_bot?start=rd_usp_issl). Исследование можно цитировать со ссылкой на эту страницу.
 
-[Политика обработки персональных данных](https://uspexx.ru/politika/)
+[Политика обработки персональных данных](https://uspexx.ru/politika/) · [Настройки статистики](https://uspexx.ru/politika/)
+
+ИП Круглов Даниил Дмитриевич · ОГРНИП 326774600849613 · ИНН 027311183306 · г. Москва · [info@uspexx.ru](mailto:info@uspexx.ru)
+
+[Оферта](https://uspexx.ru/oferta/) · [Политика обработки персональных данных](https://uspexx.ru/politika/) · [Оплата](https://uspexx.ru/kupit/)

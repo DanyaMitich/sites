@@ -18,9 +18,9 @@ The System works with both Russian and international websites and services at th
 
 It is your digital wings and a partner at once: they give lightness, speed and strength in the digital world and are ready to support any of your undertakings efficiently and with modern technology.
 
-[Open the installation bot (in Russian) →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-lichnoe&m=hero) Pricing ↓
+[Order the installation (in Russian) →](https://ai-kit.online/kupit/?ist=sistema_lichnoe_hero) Pricing ↓
 
-In the bot, step by step — the level, costs, the offer agreement and the installation path.
+Costs and the public offer agreement — before payment, on the website or in the Telegram bot (in Russian). One installation in a few short steps.
 
 ProductPersonal AI System
 
@@ -146,13 +146,13 @@ RUB 25,000 one-time
 
 We cannot install it, through our fault — we refund the full amount. Changed your mind before our work starts — we refund everything, after that — minus the work done. The terms are in the offer agreement, clause 6.
 
-[Open the installation bot (in Russian) →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-lichnoe&m=cena)
+[Order the installation (in Russian) →](https://ai-kit.online/kupit/?ist=sistema_lichnoe_cena)
 
 Your monthly costs
 
 ## Three tiers: from the foundation to the full power of the System
 
-This is not our price. You pay this money directly to providers — for VPS rental and for AI models. Each tier is added on top of the previous one and gives the System new work. A similar set bought piece by piece from contractors is about 149,000 RUB one-time; comparing it with the installation (25,000 RUB) — the calculation is below.
+This is not our price. You pay this money directly to providers — for renting a pair of servers (VPS) and for AI models. Each tier is added on top of the previous one and gives the System new work. A similar set bought piece by piece from contractors is about 149,000 RUB one-time; comparing it with the installation (25,000 RUB) — the calculation is below.
 
 The installation is separate and one-time: 25,000 RUB, see the “Pricing” block above.
 
@@ -177,7 +177,7 @@ Where 149,000 RUB comes from
 Prices are order budgets on FL.ru and YouDo (Russian freelance marketplaces), September–October 2026; we take the top quartile of budgets, not the cheapest bid. Seven contractors will deliver seven separate pieces that know nothing about each other; every breakdown means a new order.
 
 ### What tier 1 gives
-- The System runs on your VPS and accepts tasks in Telegram, by email and by voice
+- The System runs on your pair of servers — one in Russia and one abroad — and takes tasks via Telegram, email and voice
 - The System remembers past tasks, keeps copies of your data and messages you if something stops
 - A personal website with reports
 - A private channel: important System updates
@@ -209,23 +209,19 @@ Your monthly costsYou pay VPS and AI model providers directly
 
 Tier 1 · Infrastructure
 
-VPS rental: 4 cores, 8 GB of memory1 289
+Rent of a pair of servers: Russian and foreign≈ 4,000
 
 AI models for simple tasks, about 10 tasks per day≈ 600
 
-Tier 1about 1,900 RUB per month
+Tier 1about 4,600 RUB per month
 
 Tier 2 · The whole System
 
-A more powerful VPS: 8 cores, 16 GB of memory — 3,379 RUB instead of 1,289 RUB+2 090
+Subscription to a strong AI model: Claude or ChatGPT, $20, incl. VAT≈ 2,050
 
-Subscription to a strong AI model, incl. VAT≈ +2 050
+More powerful servers and a mix of models — transcribing recordings, complex reading≈ 1,850
 
-A Russian VPS for Russian websites — optional+2 980–3 840
-
-An inexpensive AI model is cheaper with a Russian VPS≈ −500
-
-Tier 2+4.1–7.5 thousand RUB per month
+Tier 2+ from 3,900 RUB per month
 
 Tier 3 · Applied
 
@@ -235,53 +231,39 @@ Powerful computers for a few hours for heavy tasks
 
 Tier 3+5–10 thousand RUB per month
 
-Total per month≈ 1,900 RUB≈ 6,000–9,400 RUB≈ 11,000–19,400 RUB
+Total per month≈ 4,600 RUBfrom 8,500 RUB≈ 13,500–18,500 RUB
 
 Where the figures come from
 
-Hosting and model prices are as of 19 October 2026 and are an estimate. Contractor prices are from the FL.ru and YouDo exchanges: 10,257 orders from 10 September to 6 October 2026, the top quartile of budgets. You can start with the first tier and add the next ones when you need them.
+Hosting and model prices are as of autumn 2026 and are an estimate. Contractor prices are from the FL.ru and YouDo exchanges: 10,257 orders from 10 September to 6 October 2026, the top quartile of budgets. You can start with the first tier and add the next ones when you need them.
 
 How it goes
 
 ## From conversation to working
 
-From choosing a level to a working System.
+Installation is no longer complicated — one installation in a few short steps, and you get straight to work.
 
 -
 
 step 1
 
-### Level and contract
+### Price and contract
 
-The bot shows the levels, monthly costs and the offer agreement. Payment — only after you agree to the contract.
+On the website or in the Telegram bot (in Russian) — the monthly costs, the public offer agreement and a personal account with Serverspace, the company your servers are rented from (an ordinary sign-up by email). Payment only after you accept the agreement.
 -
 
 step 2
 
-### A server in your name and the connections
+### Get a ready System
 
-Following the bot's prompts, you set up email, a server (VPS — a computer rented on the internet) and a Telegram bot.
--
-
-step 3
-
-### AI model
-
-Your Claude subscription or Russian models paid for in rubles.
--
-
-step 4
-
-### Installation
-
-You complete some of the steps yourself following the bot's prompts, and we do the rest.
+After payment — about 15 minutes if a ready pair of servers is already in reserve, otherwise up to 1–2 business days. You receive an invitation and an “Accept the System” button: press it — and it is yours. No learning and no complicated setup needed.
 -
 
 every day
 
-### From then on the System works on its own
+### The sooner you start, the sooner you have a full-fledged assistant
 
-Every change to the System is recorded in the change log. The updates channel is 3 months as a gift, then optional, for a separate fee.
+Forward emails to the System, dictate tasks, send files — it learns from your affairs, and every week its summaries get fuller and its suggestions more accurate. Every change to the System is recorded in the change log; the updates channel is free for 3 months, then optional for a separate fee.
 
 Security
 
@@ -361,15 +343,15 @@ The System looks after itself. Every night it copies its data. A watchdog progra
 
 How much does it cost per month?
 
-Your costs are VPS rental and payment for AI models. You pay them directly to the providers. How much that comes to is in the "Your costs per month" block above.
+Your costs are renting a pair of servers (VPS) and paying for AI models. You pay them directly to providers. How much — see the “Your monthly costs” section above.
 
 Do I need a subscription to foreign models?
 
 For the basics — no. If you already have a subscription to the best foreign models (Claude, ChatGPT and others), the bot will connect it in a few steps. If you have no foreign card, you can pay for the subscription with a Russian card via the ["Pay Worldwide"](https://platipomiru.com/?code=E2GQQ12Y) service.
 
-Where do I rent a VPS?
+Where will the System run?
 
-From any hosting provider — the VPS is rented in your name. We ourselves keep servers at [Timeweb](https://timeweb.cloud/?i=148969) and [AdminVPS](https://my.adminvps.ru/aff.php?aff=32789). AdminVPS is cheaper, but its terms forbid collecting data from websites (for example, tracking listings and prices); if the System needs that, choose Timeweb. The installation bot will tell you how much power you need.
+On your own pair of servers: a Russian one for Russian websites and services, and a foreign one for the best AI models in the world. After handover both servers are entirely yours.
 
 What if the VPS is not powerful enough?
 
@@ -389,11 +371,11 @@ In short
 
 ## You get a partner who supports you 24/7 at the speed of thought.
 
-Installation — 25,000 RUB, one time. You pay the monthly costs directly to the providers — from 1,900 RUB.
+Installation — 25,000 RUB once. Monthly costs you pay directly to providers — from 4,600 RUB.
 
-### The installation path — in the bot
+### A ready System — in a few short steps
 
-The bot will show the levels and costs, the public offer agreement before payment, and guide you through the installation steps. [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-lichnoe&m=itog)
+Costs and the public offer agreement — before payment. The sooner you start running your affairs through the System, the sooner it becomes a full-fledged assistant. [Order the installation (in Russian) →](https://ai-kit.online/kupit/?ist=sistema_lichnoe_itog)
 
 If installation fails through our fault, we refund the full amount. If you change your mind before we start work, we refund everything; after that, minus what has been done. The terms are in the public offer agreement, clause 6.
 
@@ -413,6 +395,6 @@ Contact[Telegram @property4partners](https://t.me/property4partners)
 
 2 026101 300017
 
-ExamplesWho makes itPriceCostsHow to startQuestions   [Open the installation bot →](https://ai-kit.online/v-kanal.php?t=b&s=sistema-lichnoe&m=stick)Price
+ExamplesWho makes itPriceCostsHow to startQuestions   [Order the installation (in Russian) →](https://ai-kit.online/kupit/?ist=sistema_lichnoe_stick)Price
 
 [Personal data processing policy (in Russian)](https://ai-kit.online/politika/) · [Analytics settings](https://ai-kit.online/politika/)
