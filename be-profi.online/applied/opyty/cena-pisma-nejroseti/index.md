@@ -96,7 +96,7 @@ Claude и GPT из России напрямую не оплатить. Это �
 
 Разберём вашу задачу бесплатно. Напишите, чем вы заняты и что отнимает время, — ответим, что из этого можно отдать ИИ и как начать.[Разобрать мою задачу](mailto:info@be-profi.online?subject=%D0%A0%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BC%D0%BE%D1%8E%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83)
 
-Письмо уйдёт на info@be-profi.online. Как мы обращаемся с данными — [политика](https://be-profi.online/politika/). [НазадВсе опыты](https://be-profi.online/applied/#opyty)[Опыт раньшеПодписка или оплата по счётчику: Kimi, Qwen, DeepSeek и MiMo на месяце нашей работы — калькулятор и сравнение](https://be-profi.online/applied/opyty/podpiski-modeley/)
+Письмо уйдёт на info@be-profi.online. Как мы обращаемся с данными — [политика](https://be-profi.online/politika/). [Опыт новееКогда второй модели стоит дать право остановить первую](https://be-profi.online/applied/opyty/frida-jev/)[Опыт раньшеПодписка или оплата по счётчику: Kimi, Qwen, DeepSeek и MiMo на месяце нашей работы — калькулятор и сравнение](https://be-profi.online/applied/opyty/podpiski-modeley/)
 
 [Биржа ИИ-навыков](https://be-profi.online/birzha-navykov/)
 
